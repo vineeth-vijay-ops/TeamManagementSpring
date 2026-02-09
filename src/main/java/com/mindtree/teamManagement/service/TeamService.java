@@ -27,7 +27,7 @@ public class TeamService {
 		Team teamObj = teamRepo.findById(id);
 		if(teamObj==null)
 		{
-			throw new TeamNotFoundException("No team with this id present");
+			throw new TeamNotFoundException("No team with this id present now");
 		}
 		teamObj.setLocation(team.getLocation());
 		teamRepo.save(teamObj);
